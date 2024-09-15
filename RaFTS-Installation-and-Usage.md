@@ -1,4 +1,4 @@
-# Installation
+# RaFTS Installation
 
 First, clone the [formulation-selector](https://github.com/NOAA-OWP/formulation-selector) git repo.
 
@@ -26,7 +26,7 @@ Navigate to the directory `/path/to/formulation-selector/pkg/fs_algo/`
 
 Run `pip install -e .`
 
-# Usage
+# RaFTS Usage
 Running the full RaFTS processing requires setting up multiple configuration files that correspond to the different processing steps (i.e. separate configuration files for the metrics/hydrologic signature standardization in `fsds_proc` and the catchment attribute grabbing with `proc.attr.hydfab`, etc.)
 
 ## Configuration files consist of the following:
