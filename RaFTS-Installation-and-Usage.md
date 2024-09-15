@@ -46,7 +46,7 @@ Running the full RaFTS processing requires setting up multiple configuration fil
 python fs_proc_algo.py "/path/to/algo_config.yaml"
 ```
 
-1. `fs_algo` prediction using the [fs_pred_algo.py](https://github.com/NOAA-OWP/formulation-selector/blob/main/pkg/fs_algo/fs_algo/fs_pred_algo.py)
+ 4. `fs_algo` prediction using the [fs_pred_algo.py](https://github.com/NOAA-OWP/formulation-selector/blob/main/pkg/fs_algo/fs_algo/fs_pred_algo.py)
 
 ```
 python fs_pred_algo.py "/path/to/algo_prediction_config.yaml"
