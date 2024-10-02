@@ -1,4 +1,4 @@
-This project uses the following coding styles, unit testing packages, and docstrings
+This project uses the following coding styles, unit testing packages, and docstrings. New contributions to the code repository should follow these conventions.
 
 
 ## python
