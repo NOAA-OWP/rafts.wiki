@@ -35,7 +35,7 @@ Running the full RaFTS processing requires setting up multiple configuration fil
 
 ## Configuration files
 
-### Running RAFTS: Configuration file details
+### Configuration file details
 Once the packages are installed, you may run RaFTS by modifying the configuration files to your system and desired processing. The following configuration files need to be checked/modified when running all steps in RaFTS. Refer to the example configuration files hyperlinks below for more detailed descriptions of each item in the config file.
 
 1. _**dataset config**_, e.g. [xssa_config.yaml](https://github.com/NOAA-OWP/formulation-selector/blob/main/scripts/eval_ingest/xssa/xssa_config.yaml) used by the `fsds_proc` package.
