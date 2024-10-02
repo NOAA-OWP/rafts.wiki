@@ -9,7 +9,7 @@ This project uses the following coding styles, unit testing packages, and docstr
 
 
 ## R
-- MUST use namespacing, e.g. the _**dplyr::**_ in `dplyr::filter()`
+- MUST use namespacing for non-base libraries, e.g. the _**dplyr::**_ in `dplyr::filter()`
 - [tidyverse style guide](https://style.tidyverse.org/)
 - [google R style guide](https://google.github.io/styleguide/Rguide.html)
 - docstring: [roxygen2 documentation](https://roxygen2.r-lib.org/)
