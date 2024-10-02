@@ -2,8 +2,9 @@
 
 First, clone the [formulation-selector](https://github.com/NOAA-OWP/formulation-selector) git repo.
 
-Then configure your python environment. RaFTS has been developed using python 3.12
-`conda create -n "rafts_env" python=3.12 ipython`
+Then configure your python environment. RaFTS has been developed using python 3.12:
+
+```conda create -n "rafts_env" python=3.12 ipython```
 
 
 ## `fsds_proc` installation
