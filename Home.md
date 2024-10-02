@@ -1,6 +1,10 @@
 Welcome to the formulation-selector wiki!
 
-# Regionalization and Formulation Selection & Testing (RaFTS)
+# Regionalization and Formulation Selection & Testing (RaFTS) 🛟
+
+With several models/modules to choose from for a modeling objective, it can get overwhelming to make decisions. RaFTS is here to provide support for making data-informed modeling decisions.
+
+***
 
 As NOAA OWP and its federal and academic partners build the model-agnostic Next Generation Water Resources Modeling Framework (NextGen), we will need to know how to optimally select model formulations and estimate parameter values for ungauged catchments. This problem becomes intractable when considering the unique combinations of current and future model formulations combined with the innumerable possible parameter combinations across the continent. To simplify the model selection problem, we apply an analytical tool that predicts hydrologic formulation performance using community-generated data. 
 
