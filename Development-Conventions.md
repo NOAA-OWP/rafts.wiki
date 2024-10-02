@@ -11,7 +11,8 @@ This project
 
 
 ## R
-- [ ] [tidyverse style guide](https://style.tidyverse.org/)
-- [ ] [google R style guide](https://google.github.io/styleguide/Rguide.html)
-- [ ] [roxygen2 documentation](https://roxygen2.r-lib.org/)
-- [ ] unit testing: [testthat](https://testthat.r-lib.org/)
+- MUST use namespacing, e.g. the _**dplyr::**_ in `dplyr::collect()`
+- [tidyverse style guide](https://style.tidyverse.org/)
+- [google R style guide](https://google.github.io/styleguide/Rguide.html)
+- [roxygen2 documentation](https://roxygen2.r-lib.org/)
+- unit testing: [testthat](https://testthat.r-lib.org/)
