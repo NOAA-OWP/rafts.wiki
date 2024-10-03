@@ -2,12 +2,30 @@
 
 First, clone the [formulation-selector](https://github.com/NOAA-OWP/formulation-selector) git repo.
 
-Then configure your python environment. RaFTS has been developed using python 3.12:
+```
+cd [your-desired-local-directory-here]
+git clone https://github.com/NOAA-OWP/formulation-selector.git
+cd formulation-selector
+```
+
+Then configure your python environment. RaFTS has been developed and tested using Python 3.11 and 3.12:
 
 ```conda create -n "rafts_env" python=3.12 ipython```
 
+The package has the following Python dependencies: 
+- [`pynhd`](https://github.com/hyriver/pynhd)
+- `dask`
+- `joblib`
+- `netcdf4`
+- `numpy`
+- `pandas`
+- `pyyaml`
+- `scikit_learn`
+- `setuptools`
+- `xarray`
 
-## `fsds_proc` installation
+## Install the `fsds_proc` Python Package
+The features of the formulation-selector that ingest model results and catchment attributes to predict model performances based on catchment attributes is written in Python. 
 
 ```
 > cd /path/to/fsds_proc/
@@ -15,7 +33,8 @@ Then configure your python environment. RaFTS has been developed using python 3.
 > pip install -e ./
 ```
 
-## `proc.attr.hydfab` installation
+## Install the `proc.attr.hydfab` R Package
+The features of the formulation-selector that acquire catchment attributes that feed into the model prediction algorithm (which, as noted above, is in Python) are written in R to promote compatibility with the [NOAA-OWP/hydrofabric](https://github.com/NOAA-OWP/hydrofabric). 
 
 Modify the path to `fsds_dir` inside 
 [flow.install.proc.attr.hydfab.R](https://github.com/NOAA-OWP/formulation-selector/blob/train_algo/pkg/proc.attr.hydfab/flow/flow.install.proc.attr.hydfab.R)
