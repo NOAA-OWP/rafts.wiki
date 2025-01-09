@@ -26,3 +26,5 @@ This R tool `proc.attr.hydfab` retrieves the desired catchment attributes to use
 
 The `fs_algo` python tool trains a random forest and/or multilayer perceptron on the catchment attributes acquired using `proc.attr.hydfab` to predict formulation metrics or hydrologic signatures. The tool saves the trained algorithms and generates evaluation metrics as metadata to those trained algorithms. The `fs_algo` module allows users to specify multiple hyperparameter values if a grid-search of an optimal hyperparameter algorithm is desired during the algorithm training process.
 
+## 4 & 5. Examples of how to predict the response variables in other locations
+These steps are custom, and very specific to the end-user's goals. This is where the end-user would take trained algorithms that they deem suitable for additional predictions, and then make those predictions. While this code base has some examples of how this could look like, these are not formalized processing steps like the aforementioned processing steps.
