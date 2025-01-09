@@ -12,7 +12,7 @@ The Regionalization and Formulation Testing & Selection (RaFTS) tool readily pre
 
 # RaFTS Overview
 
-The full RaFTS framework consists of multiple tools in python and R. These tools consist of the following:
+The full RaFTS framework consists of multiple tools in python and R. More details may be found in the [RaFTS processing scripts](https://github.com/NOAA-OWP/formulation-selector/wiki/0.-RaFTS-Installation-&-Usage#rafts-processing-scripts) wiki section. These tools consist of the following:
 
 ## 1. Metrics/hydrologic signature dataset processor
 
