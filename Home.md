@@ -1,6 +1,6 @@
 Welcome to the formulation-selector wiki!
 
-# Regionalization and Formulation Selection & Testing (RaFTS) 🛟
+# Regionalization and Formulation Testing and Selection (RaFTS) 🛟
 
 With several models/modules to choose from for a modeling objective, it can get overwhelming to make decisions. RaFTS is here to provide support for making data-informed modeling decisions.
 
