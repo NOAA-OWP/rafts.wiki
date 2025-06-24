@@ -1,6 +1,6 @@
 Welcome to the formulation-selector wiki!
 
-This codebase is under active development and as a result some capabilities may not work. If you are interested in using the software contained in this repo, please contact the lead developer [Guy Litt](guy.litt@noaa.gov) to discuss your interests and consider limitations to your desired application.
+This codebase is under active development and as a result some capabilities may not work. If you are interested in using the software within this repo, please contact the lead developer [Guy Litt](guy.litt@noaa.gov) to discuss your interests and consider limitations to your desired application.
 
 
 # Regionalization and Formulation Testing and Selection (RaFTS) 🛟
