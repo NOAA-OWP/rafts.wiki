@@ -1,5 +1,8 @@
 Welcome to the formulation-selector wiki!
 
+This codebase is under active development and as a result some capabilities may not work. If you are interested in using the software contained in this repo, please contact the lead developer [Guy Litt](guy.litt@noaa.gov) to discuss your interests and consider limitations to your desired application.
+
+
 # Regionalization and Formulation Testing and Selection (RaFTS) 🛟
 
 With several models/modules to choose from for a modeling objective, it can get overwhelming to make decisions. RaFTS is here to provide support for making data-informed modeling decisions.
