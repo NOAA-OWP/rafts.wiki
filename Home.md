@@ -1,5 +1,5 @@
 
-**For up-to-date documentation, please refer to README.md files. This documentation represents a historic version of the codebase, which may be relevant for stale branches, e.g. `ams_2025`.**
+**For up-to-date documentation, please refer to README.md files, e.g. the [RaFTS Overview](https://github.com/NOAA-OWP/rafts#rafts-overview). This documentation represents a historic version of the codebase, which may be relevant for stale branches, e.g. [`ams_2025`](https://github.com/NOAA-OWP/rafts/tree/ams_2025).**
 
 ------------------------
 
