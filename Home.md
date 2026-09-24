@@ -1,4 +1,7 @@
-Welcome to the formulation-selector wiki!
+
+**For up-to-date documentation, please refer to README.md files. This documentation represents a historic version of the codebase, which may be relevant for stale branches, e.g. `ams_2025`.**
+
+------------------------
 
 This codebase is under active development and as a result some capabilities may not work. If you are interested in using the software within this repo, please contact the lead developer [Guy Litt](guy.litt@noaa.gov) to discuss your interests and consider limitations to your desired application.
 
